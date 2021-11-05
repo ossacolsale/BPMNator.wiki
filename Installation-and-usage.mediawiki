@@ -43,7 +43,7 @@ activities:
 
 Then you can use BPMNator to parse and transform your YAML in a standard BPMN 2.0 file by two main ways described as follows.
 
-## Usage via libray with NodeJS or JavaScript or TypeScript
+## Usage via library with NodeJS or JavaScript or TypeScript (class `BPMNator`)
 
 You can call BPMNator from inside your JavaScript or TypeScript code:
 
@@ -52,8 +52,36 @@ import { BPMNator } from 'bpmnator';
 
 const bpmnator = new BPMNator();
 ```
+
 If you use TypeScript, you can benefit the autocompletion and all the features of _.dt_ definitions.
 
+Every method of the class `BPMNator` produce an output error in case of failure.
+
+The methods provided by the class `BPMNator` must be used as follows (see also commented rows to understand every possibile alternative):
+
+```TYPESCRIPT
+
+const URI = '/home/username/myProcess.yaml';
+const BPMN_OUTPUT = '/home/username/myProcess.bpmn';
+
+// first you must load YAML file, by URI or by content:
+if (bpmnator.LoadYAMLbyURI(URI)) {
+// if (bpmnator.LoadYAMLbyContent(content)) { //use this if you want to load directly the content of yaml file
+
+//then you must call BuildProcess() that leads the process to an intermediate stadium between YAML and BPMN
+    if (bpmnator.BuildProcess()) {   
+
+//finally you can produce BPMN in 4 different ways:
+            bpmnator.ProduceBPMN().then((bpmn_output) => doSomethingWithThe(bpmn_output)); //it's async, produce bpmn output and let you do whatever you want with it
+//            bpmnator.SaveBPMN(BPMN_OUTPUT); //use this if you want to save bpmn in a specific file
+//            let bpmn_output = bpmnator.ProduceBPMNWithoutDiagram(); //use this if you want to produce bpmn output without the diagram
+//            bpmnator.SaveBPMNWithoutDiagram(BPMN_OUTPUT); //use this if you want to save bpmn without the diagram in a specific file
+
+        }
+    } 
+}
+
+```
 
 ## Usage via CLI
 
