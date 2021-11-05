@@ -43,7 +43,7 @@ activities:
 
 Then you can use BPMNator to parse and transform your YAML in a standard BPMN 2.0 file by two main ways described as follows.
 
-## Usage via library with NodeJS or JavaScript or TypeScript (class `BPMNator`)
+## First method: the NodeJS or JavaScript or TypeScript library (class `BPMNator`)
 
 You can call BPMNator from inside your JavaScript or TypeScript code:
 
@@ -83,7 +83,7 @@ if (bpmnator.LoadYAMLbyURI(URI)) {
 
 ```
 
-## Usage via CLI
+## Second method: CLI
 
 You can also use BPMNator, with some limitations, via command line.
 
