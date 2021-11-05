@@ -15,7 +15,7 @@ This _transpilation_ occurs in two main ways:
 
 BPMNator puntually **checks the syntax and the structure** of YAML file before tranforming it into BPMN.
 
-This avoid most of the possible inconsistencies and errors that the BPMN output file can present.
+That avoids most of the potential inconsistencies and errors the BPMN output file can present.
 
 # BPMN features
 
