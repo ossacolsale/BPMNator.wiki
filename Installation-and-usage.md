@@ -40,6 +40,7 @@ activities:
 # and so on...
 
 ```
+**See the YAML syntax section of this wiki to learn every detail really soon**.
 
 Then you can use BPMNator to parse and transform your YAML in a standard BPMN 2.0 file by two main ways described as follows.
 
