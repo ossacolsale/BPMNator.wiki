@@ -56,6 +56,10 @@ into the corresponding complex BPMN 2.0 XML standard file:
 </bpmn:definitions>
 ```
 
+The BPMNator-YAML format supports a few main features of BPMN standard and is useful basically in two contexts:
 
-Navigate the side menu to explore BPMNator contents.
+1. To accelerate the design of a BPM process when you have a lot of process definitions or SOP to implement (this way you can create the main structure with BPMNator and afterwards refine the details opening the output .BPMN file with your visual editor)
+2. To quickly generate a big amount of BPMN files for research and testing purposes
+
+**Navigate the side menu to explore BPMNator contents.**
 
