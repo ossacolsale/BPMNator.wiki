@@ -1,4 +1,4 @@
-# _BPMNator_ General features
+# _BPMNator_ features introduction
 
 BPMNator is **written with NodeJS in TypeScript**.
 
@@ -11,19 +11,44 @@ This _transpilation_ occurs in two main ways:
 1. By command line feature, in NodeJS with the **BPMNator CLI**
 2. By coding, with the **BPMNator library** compatible with **NodeJS** (there's an official npm package) or simply with **Javascript** or **TypeScript**
 
+# YAML features
+
+BPMNator puntually **checks the syntax and the structure** of YAML file before tranforming it into BPMN.
+
+This avoid most of the possible inconsistencies and errors that the BPMN output file can present.
+
 # BPMN features
 
 BPMNator supports a restricted number of BPMN objects. Most of these objects are full execution-ready while a small part of them need to be enriched in some particular fields from a visual editor before BPMN can be executed.
 
-Here's the list of the supported BPMN objects:
+Following the list of the BPMN objects for the moment supported.
 
-* bpmn:process
+## Events
 * bpmn:startEvent
-'bpmn:sequenceFlow' , 'bpmn:userTask' , 'bpmn:incoming' ,
-'bpmn:outgoing' , 'bpmn:endEvent' , 'bpmn:exclusiveGateway' , 
-'bpmn:subProcess' , 'bpmn:conditionExpression' , 'bpmn:parallelGateway',
-'bpmn:task', 'bpmn:sendTask', 'bpmn:receiveTask', 'bpmn:manualTask',
-'bpmn:businessRuleTask', 'bpmn:serviceTask', 'bpmn:scriptTask',
-'bpmn:callActivity', 'bpmn:inclusiveGateway'
+* bpmn:endEvent
 
-BPMNator supports only a single start event that conventionally precedes always the first activity appearing inside YAML file, under `activities:` tag.
+## Tasks
+* bpmn:userTask
+* bpmn:subProcess
+* bpmn:task
+* bpmn:receiveTask
+* bpmn:manualTask
+* bpmn:sendTask *
+* bpmn:scriptTask *
+* bpmn:businessRuleTask *
+* bpmn:serviceTask *
+* bpmn:callActivity *
+
+**Notice! Tasks marked with an " \* " are not execution-ready and need to be completed inside a visual editor**.
+
+## Gateways
+* bpmn:exclusiveGateway
+* bpmn:inclusiveGateway
+* bpmn:parallelGateway
+
+## Expressions
+* bpmn:conditionExpression
+
+## Other limitations
+
+BPMNator **supports only a single start event** that conventionally precedes always the first activity appearing inside YAML file, under `activities:` tag.
