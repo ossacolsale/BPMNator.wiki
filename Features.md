@@ -57,7 +57,6 @@ Following the list of the BPMN objects for the moment supported.
 * Compensate Intermediate Throw Event
 * Signal Intermediate Throw Event *
 * Signal Intermediate Catch Event *
-* Link Intermediate Throw Event *
 * Message Intermediate Throw Event *
 * Message Intermediate Catch Event *
 * Timer Intermediate Catch Event *
