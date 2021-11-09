@@ -48,6 +48,22 @@ Following the list of the BPMN objects for the moment supported.
 
 ## Expressions
 * bpmn:conditionExpression
+* bpmn:condition
+
+## Intermediate events
+
+* Intermediate Throw Event
+* Conditional Intermediate Throw Event
+* Compensate Intermediate Throw Event
+* Signal Intermediate Throw Event *
+* Signal Intermediate Catch Event *
+* Link Intermediate Throw Event *
+* Message Intermediate Throw Event *
+* Message Intermediate Catch Event *
+* Timer Intermediate Catch Event *
+* Escalation Intermediate Throw Event *
+
+**Notice! Intermediate events marked with an " \* " are not execution-ready and need to be completed inside a visual editor**
 
 ## Other limitations
 
