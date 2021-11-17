@@ -6,11 +6,19 @@ There are two ways to install BPMNator. Via npm repository or cloning git reposi
 
 ## Way 1: install via npm
 
+If you want to use BPMNator as a library:
+
 ```BASH
 # (optionally) init a new NodeJS project:
 npm init
-# just install bpmnator:
+# just install bpmnator locally:
 npm i bpmnator
+```
+Or if you want to use BPMNator both as a library and as command-line program:
+
+```BASH
+# install bpmnator globally
+npm i --global bpmnator
 ```
 
 ## Way 2: install from git repository
@@ -88,7 +96,9 @@ if (bpmnator.LoadYAMLbyURI(URI)) {
 
 You can also use BPMNator, with some limitations, via command line.
 
-If you used npm installation:
+* If you used npm global installation __just type `bpmnator` in your shell console__.
+
+* Else, if you used npm local installation, just make the following steps:
 
 ```BASH
 # go inside "bpmnator" folder in one of two possible ways:
@@ -96,7 +106,7 @@ cd node_modules/bpmnator
 # execute main file:
 node dist/bin/bmpnator
 ```
-If you used cloned git repository compilation
+* If you used cloned git repository compilation
 
 ```BASH
 # go inside "bpmnator" folder in one of two possible ways:
@@ -110,14 +120,14 @@ The CLI provides two modes.
 ### BPMN to stdout
 
 ```BASH
-node  dist/bin/bpmnator  yaml_file_uri
+bpmnator  yaml_file_uri
 ```
 With only one parameter (the complete uri of yaml file), BPMNator prints the BPMN content directly to standard output.
 
 ### BPMN to file
 
 ```BASH
-node  dist/bin/bpmnator  yaml_file_uri  bpmn_file_uri
+bpmnator  yaml_file_uri  bpmn_file_uri
 ```
 With two parameters (the complete uri of yaml input file and the complete uri of bpmn file to write), BPMNator saves BPMN content into the file you indicate.
 
