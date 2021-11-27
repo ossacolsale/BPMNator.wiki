@@ -2,7 +2,7 @@
 
 BPMNator is **written with NodeJS in TypeScript**.
 
-BPMNator is a sort of **surrogate of BPMN format, with restricted features, that uses a synthetic YAML syntax** instead of XML. That is, BPMNator can manage a subset of principals BPMN objects by YAML syntax.
+BPMNator is a sort of **surrogate of BPMN format, with restricted features, that uses a synthetic YAML syntax** instead of XML. That is, BPMNator can manage a subset of principal BPMN objects by YAML syntax.
 
 Starting from YAML, BPMNator generates a **BPMN 2.0 standard format** file, **execution-ready** and **visual-modeling-ready** (with any BPMN visual editor).
 
