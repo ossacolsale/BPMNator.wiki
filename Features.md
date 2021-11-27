@@ -13,7 +13,7 @@ This _transpilation_ occurs in two main ways:
 
 # YAML features
 
-BPMNator puntually **checks the syntax and the structure** of YAML file before tranforming it into BPMN.
+BPMNator punctually **checks the syntax and the structure** of YAML file before transforming it into BPMN.
 
 That avoids most of the potential inconsistencies and errors the BPMN output file can present.
 
