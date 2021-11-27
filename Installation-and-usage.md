@@ -64,7 +64,7 @@ const bpmnator = new BPMNator();
 
 If you use TypeScript, you can benefit the autocompletion and all the features of _.dt_ definitions.
 
-Every method of the class `BPMNator` produce an output error in case of failure.
+Every method of the class `BPMNator` produces an output error in case of failure.
 
 The methods provided by the class `BPMNator` must be used as follows (see also commented rows to understand every possibile alternative):
 
